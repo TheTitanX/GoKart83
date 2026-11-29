@@ -4,6 +4,14 @@ A tiny scrolling racing game written in TI-BASIC by Mike Brunner (Titan_X).
 Originally developed in 1998, archived on ticalc.org in January 2000, and
 revisited in November 2026. The ambulance is still in service!
 
+## Project scope
+
+This repository is dedicated exclusively to the original monochrome TI-83
+edition of GoKart and its TI-BASIC revisions. Ports to other calculators or
+programming languages are separate projects and are not included here.
+The Python utility under `tools/` is a host-side TI-83 development tool,
+not a playable port of GoKart; Python is not required to play the game.
+
 ## Play
 
 Download [`GOKART.83p`](GOKART.83p) and transfer it to an original monochrome
@@ -33,7 +41,7 @@ release v83.0; the recovered binary and its README display v83.1.
 
 - `GOKART.83p`: current calculator binary (original TI-83 format).
 - `src/GOKART.tibasic`: decoded, byte-round-trippable TI-BASIC source.
-- `tools/gokart_codec.py`: Python 3 codec for the token subset used in GoKart.
+- `tools/gokart_codec.py`: Host-side Python 3 TI-BASIC binary codec (development only).
 - `docs/original-readme.txt`: recovered original documentation, unmodified.
 - `docs/development-history.md`: snapshot provenance and checksums.
 - `docs/testing.md`: manual regression checklist.
