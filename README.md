@@ -8,7 +8,8 @@ revisited in November 2026. The ambulance is still in service!
 
 This repository is dedicated exclusively to the original monochrome TI-83
 edition of GoKart and its TI-BASIC revisions. Ports to other calculators or
-programming languages are separate projects and are not included here.
+programming languages are separate projects; the historical TI-86 fork is
+preserved in the archive only, not included in the active TI-83 release.
 The Python utility under `tools/` is a host-side TI-83 development tool,
 not a playable port of GoKart; Python is not required to play the game.
 
@@ -36,6 +37,8 @@ message. See [player README](docs/readme.txt) and [changelog](CHANGELOG.md).
 
 - [v83.0 — original ticalc.org distribution and catalog record](archive/v83.0/README.md), including the unmodified 1,328-byte ZIP.
 - [v83.1 — recovered historical program and documentation](archive/v83.1/README.md), preserved separately from the active release.
+
+- [v86.1 — TI-86 historical fork](archive/ti86/README.md): inactive; preserved as-is, with no further releases planned.
 
 ## Development
 
@@ -76,7 +79,8 @@ The original and first difficulty build were reported working in Wabbitemu.
 The recovered files have valid checksums and byte-exact source round trips.
 The final snapshot has not been independently executed in this environment.
 TI-83 Plus/TI-84 Plus require format conversion; CE/Evo ports are not included.
-The TI-86 version is a separate project. No calculator ROMs are distributed.
+The TI-86 version is an inactive historical fork, archived separately.
+No calculator ROMs are distributed.
 
 Original archive: [ticalc.org, file 10721](https://www.ticalc.org/archives/files/fileinfo/107/10721.html).
 
