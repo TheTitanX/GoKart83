@@ -32,6 +32,11 @@ The program is unlocked. Importing it replaces an existing program of the same n
 The game-over screen includes the score, stage, selected class and a score-based
 message. See [player README](docs/readme.txt) and [changelog](CHANGELOG.md).
 
+## Historical archive
+
+- [v83.0 — original ticalc.org catalog record](archive/v83.0/README.md) (exact original ZIP pending retrieval).
+- [v83.1 — recovered historical program and documentation](archive/v83.1/README.md), preserved separately from the active release.
+
 ## Development
 
 The full recovered development sequence is represented by ten Git commits,
