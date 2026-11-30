@@ -22,13 +22,17 @@ Historical catalog record captured November 30, 2026, before publication of the 
 
 ## Preservation status
 
-The original ZIP could not be retrieved during this capture. The catalog record and
-manifest are preserved here, but the exact original archive is not yet present.
-The recovered historical program and README are separately preserved under
-[archive/v83.1](../v83.1/README.md). They identify themselves as v83.1, and the
-recovered program is 970 bytes rather than the 965 bytes shown in the listing.
-Their equivalence to the original archive has not been established. No substitute
-ZIP or missing Internet shortcut has been fabricated.
+The [original ZIP](gokart83.zip) is preserved byte-for-byte from the author's
+uploaded copy. Its 1,328-byte size and all three entry names and uncompressed
+sizes match the historical ticalc.org manifest. ZIP CRC checks passed.
 
-When the original 1,328-byte ZIP is obtained, retain it unmodified as
-`archive/v83.0/gokart83.zip` and record its SHA-256 checksum.
+SHA-256: `a07cfcc1cbecf60201664f92e7464ff59ddc3775d02b88d4373dd61281e66ae2`
+
+The original README actually identifies the program as GoKart v83.1,
+despite the catalog title v83.0. This directory uses the catalog version
+for archival continuity. The original ZIP has not been repacked, edited,
+or renamed internally. Its original Titan Entertainment URL shortcut is intact.
+
+The separate [recovered historical baseline](../v83.1/README.md) contains a
+970-byte program, rather than the 965-byte program in this ZIP. Their
+byte-level equivalence has not been established. Neither is the current v83.2 release.

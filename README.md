@@ -34,7 +34,7 @@ message. See [player README](docs/readme.txt) and [changelog](CHANGELOG.md).
 
 ## Historical archive
 
-- [v83.0 — original ticalc.org catalog record](archive/v83.0/README.md) (exact original ZIP pending retrieval).
+- [v83.0 — original ticalc.org distribution and catalog record](archive/v83.0/README.md), including the unmodified 1,328-byte ZIP.
 - [v83.1 — recovered historical program and documentation](archive/v83.1/README.md), preserved separately from the active release.
 
 ## Development
