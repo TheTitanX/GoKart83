@@ -4,6 +4,8 @@ A tiny scrolling racing game written in TI-BASIC by Mike Brunner (Titan_X).
 Originally developed in 1998, archived on ticalc.org in January 2000, and
 revisited in November 2026. The ambulance is still in service!
 
+![GoKart gameplay](gokart83.gif)
+
 ## Project scope
 
 This repository is dedicated exclusively to the original monochrome TI-83
