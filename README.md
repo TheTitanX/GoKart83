@@ -4,6 +4,10 @@ A tiny scrolling racing game written in TI-BASIC by Mike Brunner (Titan_X).
 Originally developed in 1998, archived on ticalc.org in January 2000, and
 revisited in November 2026. The ambulance is still in service!
 
+> **Status:** GoKart v83.2 was published on ticalc.org on December 1, 2026, updating the original January 2, 2000 archive entry.
+>
+> [Download from ticalc.org](https://www.ticalc.org/archives/files/fileinfo/107/10721.html) · [Download distribution ZIP from GitHub](release/gokart83.zip)
+
 ![GoKart gameplay](gokart83.gif)
 
 ## Project scope
@@ -84,7 +88,7 @@ TI-83 Plus/TI-84 Plus require format conversion; CE/Evo ports are not included.
 The TI-86 version is an inactive historical fork, archived separately.
 No calculator ROMs are distributed.
 
-Original archive: [ticalc.org, file 10721](https://www.ticalc.org/archives/files/fileinfo/107/10721.html).
+Current ticalc.org listing (original archive entry, updated to v83.2): [ticalc.org, file 10721](https://www.ticalc.org/archives/files/fileinfo/107/10721.html).
 
 Copyright (C) 1998-2026 TITAN / Mike Brunner. No new software license has
 been assigned; licensing terms remain for the author to decide.
