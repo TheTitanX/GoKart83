@@ -21,8 +21,9 @@ The original TI-82 uses the `fPart` and `int` tokens without an attached
 opening parenthesis. The stage check is `fPart (F/1000)=0`, with the
 opening parenthesis entered separately. The road uses `int (3*rand)-1`
 to choose a step of −1, 0 or 1. The port leaves its scratch variables in
-memory because the original TI-82 has no `DelVar` command. The kart is
-drawn as `T` and the ambulance as `[+]` using the TI-82 character set.
+memory because the original TI-82 has no `DelVar` command. The kart uses
+the original superscript `ᵀ` (matrix transpose) glyph. The ambulance
+is drawn as `[+]`.
 
 The binary has been checked against the TI-82 link file format and the
 source. A run on a physical TI-82 or an emulator with a TI-82 ROM is pending.

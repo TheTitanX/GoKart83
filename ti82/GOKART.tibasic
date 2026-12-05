@@ -7,7 +7,7 @@ FullScreen
 0→F
 0→G
 ClrHome
-Disp "","    +------+","    :      :","    :      :","    :      :","    +------+"
+Disp "","    +------+","    !      !","    !      !","    !      !","    +------+"
 For(X,1,200)
 End
 Output(3,6,"GOKART")
@@ -25,7 +25,7 @@ Pause
 Menu("SELECT CLASS","50CC",1,"100CC",2,"150CC",3)
 Lbl 3
 ClrHome
-Disp " +-+"," : :"," : :"," : :"," +-+","",""
+Disp " +-+"," ! !"," ! !"," ! !"," +-+","",""
 For(X,2,4)
 For(Y,1,200)
 End
@@ -39,7 +39,7 @@ Output(8,2,"---------------")
 Output(8,1,G)
 End
 Output(8,B,":    :")
-Output(6,A,"T")
+Output(6,A,"ᵀ")
 getKey→H
 If H≠0
 Then
@@ -50,7 +50,7 @@ If H=24
 A-1→A
 If H=26
 A+1→A
-Output(6,A,"T")
+Output(6,A,"ᵀ")
 End
 int (3*rand)-1→X
 If X=⁻1 and B≠2
@@ -90,7 +90,7 @@ Goto 4
 Lbl 2
 6→I
 ClrHome
-Disp " +-+"," : :"," : :"," : :"," +-+","",""
+Disp " +-+"," ! !"," ! !"," ! !"," +-+","",""
 For(X,2,4)
 For(Y,1,200)
 End
@@ -104,7 +104,7 @@ Output(8,2,"---------------")
 Output(8,1,G)
 End
 Output(8,B,":    :")
-Output(5,A,"T")
+Output(5,A,"ᵀ")
 getKey→H
 If H≠0
 Then
@@ -115,7 +115,7 @@ If H=24
 A-1→A
 If H=26
 A+1→A
-Output(5,A,"T")
+Output(5,A,"ᵀ")
 End
 int (3*rand)-1→X
 If X=⁻1 and B≠2
@@ -159,7 +159,7 @@ Lbl 1
 6→I
 6→J
 ClrHome
-Disp " +-+"," : :"," : :"," : :"," +-+","",""
+Disp " +-+"," ! !"," ! !"," ! !"," +-+","",""
 For(X,2,4)
 For(Y,1,200)
 End
@@ -173,7 +173,7 @@ Output(8,2,"---------------")
 Output(8,1,G)
 End
 Output(8,B,":    :")
-Output(4,A,"T")
+Output(4,A,"ᵀ")
 getKey→H
 If H≠0
 Then
@@ -184,7 +184,7 @@ If H=24
 A-1→A
 If H=26
 A+1→A
-Output(4,A,"T")
+Output(4,A,"ᵀ")
 End
 int (3*rand)-1→X
 If X=⁻1 and B≠2
@@ -243,29 +243,29 @@ If F<500
 Then
 If K=3
 Then
-Output(8,1,"WELCOME TO 1998")
+Output(8,1,"WELCOME TO 1998!")
 Else
-Output(8,1,"CRASH AND BURN")
+Output(8,1,"CRASH AND BURN!")
 End
 Else
 If K=1
 Then
-Output(8,1,"TRY 100CC NEXT")
+Output(8,1,"TRY 100CC NEXT!")
 Else
 If K=3 and F>5000
 Then
 Output(7,2,"IN CLASS, HUH?")
-Output(8,1,"NICE PRIORITIES")
+Output(8,1,"NICE PRIORITIES!")
 Else
 If F>2000
 Then
-Output(8,3,"KART ATTACK")
+Output(8,3,"KART ATTACK!")
 Else
 If F>1000
 Then
-Output(8,4,"ON A ROLL")
+Output(8,4,"ON A ROLL!")
 Else
-Output(8,3,"WHEEL DONE")
+Output(8,3,"WHEEL DONE!")
 End
 End
 End

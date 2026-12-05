@@ -10,7 +10,7 @@ from gokart_codec import TOKENS, encode, pack_program
 TI82_TOKENS = {
     token: spelling
     for token, spelling in TOKENS.items()
-    if len(token) == 1 and token not in (b'\x0e', b'\x2d')
+    if len(token) == 1
 }
 TI82_TOKENS.update({
     b'\x07': ']',
