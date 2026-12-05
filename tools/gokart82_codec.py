@@ -6,11 +6,11 @@ from pathlib import Path
 from gokart_codec import TOKENS, encode, pack_program
 
 # https://merthsoft.com/linkguide/ti82/tokens.html
-# Retain the shared single-byte tokens and override the TI-82 spellings.
+# Reuse the shared tokens, including the regression b used in the ambulance.
 TI82_TOKENS = {
     token: spelling
     for token, spelling in TOKENS.items()
-    if len(token) == 1
+    if len(token) == 1 or spelling == 'b'
 }
 TI82_TOKENS.update({
     b'\x07': ']',

@@ -23,10 +23,11 @@ opening parenthesis entered separately. The road uses `int (3*rand)-1`
 to choose a step of −1, 0 or 1. The port leaves its scratch variables in
 memory because the original TI-82 has no `DelVar` command. The kart uses
 the original superscript `ᵀ` (matrix transpose) glyph. The ambulance
-is drawn as `[+]`.
+uses the original `[+b` sprite. Steering into either wall triggers a crash
+against the current road row before the next scroll.
 
-The binary has been checked against the TI-82 link file format and the
-source. A run on a physical TI-82 or an emulator with a TI-82 ROM is pending.
+The binary has been checked against the TI-82 link file format and run
+in TilEm with TI-82 ROM 19.0.
 
 ## Build and verify
 
