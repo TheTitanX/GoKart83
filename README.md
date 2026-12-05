@@ -10,11 +10,13 @@ revisited in November 2026. The ambulance is still in service!
 
 ![GoKart gameplay](gokart83.gif)
 
-## Project scope
+## Calculator editions
 
-The main release targets the original monochrome TI-83.
-[GoKart v2.1 for the original TI-82](ti82/README.md) is maintained alongside it,
-with its own [downloadable program](ti82/GOKART.82p) and source.
+| Calculator | Playable program | TI-BASIC source | Documentation |
+| --- | --- | --- | --- |
+| Original TI-83 | [GOKART.83p](GOKART.83p) | [GOKART.tibasic](src/GOKART.tibasic) | [Player guide](docs/readme.txt) |
+| Original TI-82 | [GOKART.82p](ti82/GOKART.82p) | [GOKART.tibasic](ti82/GOKART.tibasic) | [Installation, gameplay, and build guide](ti82/README.md) |
+
 The historical TI-86 fork is preserved in the archive. The Python utilities
 under `tools/` build the calculator files on a computer.
 

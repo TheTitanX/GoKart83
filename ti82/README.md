@@ -6,7 +6,8 @@ GoKart v2.1 is a standalone TI-BASIC port of GoKart v83.2 by Mike Brunner
 crash and ambulance sequence, and the score, stage and class results.
 
 Transfer the file with TI-82-compatible link software. On the calculator,
-press **PRGM**, select **GOKART** from **EXEC**, then press **ENTER** to run it.
+select **FullScreen** in **MODE**. Press **PRGM**, select **GOKART** from
+**EXEC**, then press **ENTER** to run it.
 Press **ENTER** again at the title screen to open the class menu. Use the
 left and right arrows to steer. Press **2nd** to pause and **ENTER** to resume.
 Each racing iteration earns 10 points. The stage advances every 1,000 points.
@@ -15,19 +16,47 @@ The calculator program is editable. Back up an existing program named
 `GOKART` before replacing it. The game uses the full home screen and writes
 scratch variables `A` through `K`, `X` and `Y`.
 
+## Program and source
+
+| Path | Purpose |
+| --- | --- |
+| [GOKART.82p](GOKART.82p) | Editable calculator program ready to transfer |
+| [GOKART.tibasic](GOKART.tibasic) | Plain-text TI-BASIC source for the TI-82 |
+| [gokart82_codec.py](../tools/gokart82_codec.py) | Builds the TI-82 program file and verifies it against the source |
+| [TI-83 GOKART.tibasic](../src/GOKART.tibasic) | Companion TI-BASIC source for the original TI-83 |
+
+The source starts with the title and class menu. Labels `1`, `2`, and `3`
+select 50cc, 100cc, and 150cc respectively. Each class has its own race,
+crash, and ambulance sequence and branches to the shared results at label `4`.
+
+| Class | Kart row | Extra delay per loop |
+| --- | ---: | ---: |
+| 50cc | 4 | 30 iterations |
+| 100cc | 5 | 15 iterations |
+| 150cc | 6 | 0 iterations |
+
+`A` is the kart column. `B` is the left edge of the next road row.
+`C`, `D`, `E`, `I`, and `J` hold road positions from earlier rows.
+The right wall is five columns from the left wall. `F` and `G` hold the
+score and stage, and `H` holds the latest key code.
+
 ## TI-82 compatibility
 
-The original TI-82 uses the `fPart` and `int` tokens without an attached
-opening parenthesis. The stage check is `fPart (F/1000)=0`, with the
-opening parenthesis entered separately. The road uses `int (3*rand)-1`
-to choose a step of −1, 0 or 1. The port leaves its scratch variables in
-memory because the original TI-82 has no `DelVar` command. The kart uses
-the original superscript `ᵀ` (matrix transpose) glyph. The ambulance
-uses the original `[+b` sprite. Steering into either wall triggers a crash
-against the current road row before the next scroll.
+The TI-82 source follows the TI-83 v83.2 statement order, including where
+the race loop checks for a wall collision. The kart can briefly appear over
+a wall between steering and the next loop check. Both editions use the
+superscript `ᵀ` for the kart and `[+b` for the ambulance.
 
-The binary has been checked against the TI-82 link file format and run
-in TilEm with TI-82 ROM 19.0.
+| TI-83 source | TI-82 equivalent |
+| --- | --- |
+| `fPart(F/1000)` | `fPart (F/1000)`, with a separate opening parenthesis |
+| `randInt(⁻1,1` | `int (3*rand)-1`, which also chooses −1, 0, or 1 |
+| `DelVar` scratch cleanup | Scratch variables stay in memory because the TI-82 lacks `DelVar` |
+| `GOKART-V83.2` | `GOKART V2.1` on the results screen |
+
+The TI-82 listing uses one statement per line and explicitly closes the
+parentheses that the TI-83 listing omits at statement boundaries.
+The binary was transferred and run in TilEm with TI-82 ROM 19.0.
 
 ## Build and verify
 

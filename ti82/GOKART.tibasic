@@ -1,4 +1,3 @@
-FullScreen
 8→A
 6→B
 6→C
@@ -50,11 +49,8 @@ If H=24
 A-1→A
 If H=26
 A+1→A
-End
-If A>E and A<E+5
-Then
-If H≠0
 Output(6,A,"ᵀ")
+End
 int (3*rand)-1→X
 If X=⁻1 and B≠2
 B-1→B
@@ -66,7 +62,6 @@ B→C
 F+10→F
 Output(6,A," ")
 Disp ""
-End
 End
 Output(6,A,"*")
 For(X,1,100)
@@ -119,11 +114,8 @@ If H=24
 A-1→A
 If H=26
 A+1→A
-End
-If A>I and A<I+5
-Then
-If H≠0
 Output(5,A,"ᵀ")
+End
 int (3*rand)-1→X
 If X=⁻1 and B≠2
 B-1→B
@@ -137,7 +129,6 @@ F+10→F
 Output(5,A," ")
 Disp ""
 For(X,1,15)
-End
 End
 End
 Output(5,A,"*")
@@ -192,11 +183,8 @@ If H=24
 A-1→A
 If H=26
 A+1→A
-End
-If A>J and A<J+5
-Then
-If H≠0
 Output(4,A,"ᵀ")
+End
 int (3*rand)-1→X
 If X=⁻1 and B≠2
 B-1→B
@@ -211,7 +199,6 @@ F+10→F
 Output(4,A," ")
 Disp ""
 For(X,1,30)
-End
 End
 End
 Output(4,A,"*")
