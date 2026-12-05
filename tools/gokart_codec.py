@@ -25,20 +25,24 @@ def decode(raw):
     return ''.join(out)
 
 REVERSE=sorted(((s,b) for b,s in TOKENS.items()),key=lambda t:-len(t[0]))
-def encode(source):
+def encode(source, reverse_tokens=REVERSE):
     out=bytearray(); i=0
     while i<len(source):
-        for s,b in REVERSE:
+        for s,b in reverse_tokens:
             if source.startswith(s,i): out.extend(b); i+=len(s); break
         else: raise ValueError(f'Unknown source token at {i}: {source[i:i+24]!r}')
     return bytes(out)
 
+def pack_program(header, variable_header, tokens):
+    variable_data = struct.pack('<H', len(tokens)) + tokens
+    entry_length = struct.pack('<H', len(variable_data))
+    section = b'\x0b\x00' + entry_length + variable_header + entry_length + variable_data
+    return header + struct.pack('<H', len(section)) + section + struct.pack('<H', sum(section) & 65535)
+
+
 def rebuild(template,source):
     parse(template)
-    raw=encode(source)
-    p=lambda n:struct.pack('<H',n)
-    section=p(11)+p(len(raw)+2)+template[59:68]+p(len(raw)+2)+p(len(raw))+raw
-    return template[:53]+p(len(section))+section+p(sum(section)&65535)
+    return pack_program(template[:53], template[59:68], encode(source))
 
 if __name__ == '__main__':
     import argparse

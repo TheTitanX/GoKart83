@@ -12,12 +12,11 @@ revisited in November 2026. The ambulance is still in service!
 
 ## Project scope
 
-This repository is dedicated exclusively to the original monochrome TI-83
-edition of GoKart and its TI-BASIC revisions. Ports to other calculators or
-programming languages are separate projects; the historical TI-86 fork is
-preserved in the archive only, not included in the active TI-83 release.
-The Python utility under `tools/` is a host-side TI-83 development tool,
-not a playable port of GoKart; Python is not required to play the game.
+The main release targets the original monochrome TI-83.
+[GoKart v2.1 for the original TI-82](ti82/README.md) is maintained alongside it,
+with its own [downloadable program](ti82/GOKART.82p) and source.
+The historical TI-86 fork is preserved in the archive. The Python utilities
+under `tools/` build the calculator files on a computer.
 
 ## Play
 
