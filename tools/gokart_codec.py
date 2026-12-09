@@ -36,7 +36,8 @@ def encode(source, reverse_tokens=REVERSE):
 def pack_program(header, variable_header, tokens):
     variable_data = struct.pack('<H', len(tokens)) + tokens
     entry_length = struct.pack('<H', len(variable_data))
-    section = b'\x0b\x00' + entry_length + variable_header + entry_length + variable_data
+    entry_header_length = struct.pack('<H', len(entry_length) + len(variable_header))
+    section = entry_header_length + entry_length + variable_header + entry_length + variable_data
     return header + struct.pack('<H', len(section)) + section + struct.pack('<H', sum(section) & 65535)
 
 

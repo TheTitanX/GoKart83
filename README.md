@@ -15,6 +15,7 @@ revisited in November 2026. The ambulance is still in service!
 | Calculator | Playable program | TI-BASIC source | Documentation |
 | --- | --- | --- | --- |
 | Original TI-83 | [GOKART.83p](GOKART.83p) | [GOKART.tibasic](src/GOKART.tibasic) | [Player guide](docs/readme.txt) |
+| TI-83 Plus (MirageOS) | [GOKARTM.8xp](ti83plus/GOKARTM.8xp) | [GOKARTM.tibasic](ti83plus/GOKARTM.tibasic) | [Installation and build guide](ti83plus/README.md) |
 | Original TI-82 | [GOKART.82p](ti82/GOKART.82p) | [GOKART.tibasic](ti82/GOKART.tibasic) | [Installation, gameplay, and build guide](ti82/README.md) |
 
 The historical TI-86 fork is preserved in the archive. The Python utilities
@@ -85,7 +86,8 @@ retain the original separators. See the [TI-83 token reference](https://debrouxl
 The original and first difficulty build were reported working in Wabbitemu.
 The recovered files have valid checksums and byte-exact source round trips.
 The final snapshot has not been independently executed in this environment.
-TI-83 Plus/TI-84 Plus require format conversion; CE/Evo ports are not included.
+The TI-83 Plus has a separate MirageOS-compatible `.8xp` edition. The original
+`.83p` release is for the TI-83. CE/Evo ports are outside this repository.
 The TI-86 version is an inactive historical fork, archived separately.
 No calculator ROMs are distributed.
 
