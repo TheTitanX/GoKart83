@@ -16,7 +16,7 @@ The road scrolls automatically. You earn 10 points for each scroll
 and start a new stage every 1,000 points.
 
 Press 2nd to pause and ENTER to resume. Hit a wall and the ambulance
-will come get you. After 28 years, it's still in service!
+will come to the rescue. After 28 years, it's still in service!
 
 Your score, stage and class appear after the crash. Press ENTER to
 finish. Feel free to show off your score for some lunchroom cred.
@@ -47,10 +47,9 @@ IV. WHAT'S NEW IN GOKART CE v2.2
 
 V. INSTALLATION
 
-Extract GOKARTCE.8xp and transfer it to RAM on your TI-84 Plus CE
-using WebTILP or compatible link software. Back up any existing
-GOKARTCE before replacing it. The game runs on stock firmware.
-You don't need Python, arTIfiCE, CLIBS or a separate launcher.
+Extract GOKARTCE.8xp and transfer it to RAM on your TI-84 Plus CE. Back
+up any existing GOKARTCE before replacing it. The game runs on stock
+firmware.
 
 Press PRGM, choose GOKARTCE from EXEC and press ENTER to run.
 Press ENTER at the title screen to bring up the class menu.
