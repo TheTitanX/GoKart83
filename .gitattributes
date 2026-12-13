@@ -4,3 +4,7 @@
 *.tibasic text eol=lf
 *.txt text eol=lf
 docs/original-readme.txt -text
+*.8xp binary
+ti84ce/*.md text eol=lf
+ti84ce/tools/*.py text eol=lf
+ti84ce/SHA256SUMS.txt text eol=lf

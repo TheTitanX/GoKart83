@@ -1,0 +1,251 @@
+Full
+Classic
+13→A:11→B:11→C:11→D:11→E:0→F:0→G
+ClrHome
+Output(2,10,"+------+")
+Output(3,10,"|      |")
+Output(4,10,"|      |")
+Output(5,10,"|      |")
+Output(6,10,"+------+")
+Wait 0.50
+Output(3,11,"GOKART")
+Wait 0.45
+Output(4,13,"BY")
+Wait 0.47
+Output(5,12,"MIKE")
+Wait 0.47
+Output(7,6,"COPYRIGHT(C)2026")
+Output(8,11,"TITAN")
+Pause
+Menu("SELECT CLASS","50CC",1,"100CC",2,"150CC",3,"CE TURBO",5)
+Lbl 1
+1→K
+11→I:11→J
+Goto GO
+Lbl 2
+2→K
+11→I
+Goto GO
+Lbl 3
+3→K
+Goto GO
+Lbl 5
+4→K
+Lbl GO
+ClrHome
+Disp "","","","","","","","",""
+Output(2,7,"+-+")
+Output(3,7,"| |")
+Output(4,7,"| |")
+Output(5,7,"| |")
+Output(6,7,"+-+")
+Wait 0.30
+Output(3,8,"*")
+Wait 0.45
+Output(4,8,"*")
+Wait 0.45
+Output(5,8,"*")
+Wait 0.35
+If K=1:Goto A
+If K=2:Goto B
+If K=3:Goto C
+Goto T
+Lbl A
+While A>J and A<J+5
+If F=G*1000
+Then
+G+1→G
+Output(8,7,"---------------")
+Output(8,6,G)
+End
+Output(8,B,":    :")
+Output(4,A,"ᵀ")
+Wait 0.18
+getKey→H
+If H≠0
+Then
+Output(4,A," ")
+If H=21:Pause
+If H=24:A-1→A
+If H=26:A+1→A
+Output(4,A,"ᵀ")
+End
+randInt(⁻1,1)→X
+If X=⁻1 and B≠7:B-1→B
+If X=1 and B≠15:B+1→B
+I→J:E→I:D→E:C→D:B→C:F+10→F
+Output(4,A," ")
+Disp ""
+Output(8,6,"                ")
+End
+DelVar J:DelVar I
+4→H
+Goto CR
+Lbl B
+While A>I and A<I+5
+If F=G*1000
+Then
+G+1→G
+Output(8,7,"---------------")
+Output(8,6,G)
+End
+Output(8,B,":    :")
+Output(5,A,"ᵀ")
+Wait 0.12
+getKey→H
+If H≠0
+Then
+Output(5,A," ")
+If H=21:Pause
+If H=24:A-1→A
+If H=26:A+1→A
+Output(5,A,"ᵀ")
+End
+randInt(⁻1,1)→X
+If X=⁻1 and B≠7:B-1→B
+If X=1 and B≠15:B+1→B
+E→I:D→E:C→D:B→C:F+10→F
+Output(5,A," ")
+Disp ""
+Output(8,6,"                ")
+End
+DelVar I
+5→H
+Goto CR
+Lbl C
+While A>E and A<E+5
+If F=G*1000
+Then
+G+1→G
+Output(8,7,"---------------")
+Output(8,6,G)
+End
+Output(8,B,":    :")
+Output(6,A,"ᵀ")
+Wait 0.08
+getKey→H
+If H≠0
+Then
+Output(6,A," ")
+If H=21:Pause
+If H=24:A-1→A
+If H=26:A+1→A
+Output(6,A,"ᵀ")
+End
+randInt(⁻1,1)→X
+If X=⁻1 and B≠7:B-1→B
+If X=1 and B≠15:B+1→B
+D→E:C→D:B→C:F+10→F
+Output(6,A," ")
+Disp ""
+Output(8,6,"                ")
+End
+6→H
+Goto CR
+Lbl T
+While A>E and A<E+5
+If F=G*1000
+Then
+G+1→G
+Output(8,1,"--------------------------")
+Output(8,1,G)
+End
+Output(8,B,":    :")
+Output(6,A,"ᵀ")
+Wait 0.04
+getKey→H
+If H≠0
+Then
+Output(6,A," ")
+If H=21:Pause
+If H=24:A-1→A
+If H=26:A+1→A
+Output(6,A,"ᵀ")
+End
+randInt(⁻1,1)→X
+If X=⁻1 and B≠3:B-1→B
+If X=1 and B≠19:B+1→B
+D→E:C→D:B→C:F+10→F
+Output(6,A," ")
+Disp ""
+Output(8,1,"                          ")
+End
+6→H
+Lbl CR
+Output(H,A,"*")
+Wait 0.28
+Output(H-1,A-1,"***")
+Output(H,A-1,"***")
+Output(H+1,A-1,"***")
+Wait 0.60
+Output(H-1,A-1,"   ")
+Output(H,A-1," * ")
+Output(H+1,A-1,"   ")
+Wait 0.30
+Output(H,A," ")
+6→B
+If K=4:1→B
+If A=B+1
+Then
+Output(H,B,"[+b")
+Else
+For(X,B,A-2)
+If X=B
+Then
+Wait 0.06
+Else
+Wait 0.26
+End
+Output(H,X," [+b")
+End
+End
+Wait 1.35
+ClrHome
+Output(1,6,"SCORE:"):Output(1,12,F)
+Output(2,6,"STAGE:"):Output(2,12,G)
+Output(3,6,"CLASS:")
+If K=1:Output(3,12,"50CC")
+If K=2:Output(3,12,"100CC")
+If K=3:Output(3,12,"150CC")
+If K=4:Output(3,12,"CE TURBO")
+Output(5,7,"GOKART CE V2.2")
+Output(6,7,"BY MIKE BRUNNER")
+If K=4 and F≤1000
+Then
+Output(8,4,"BACK AFTER 28 YEARS!")
+Else
+If F<500
+Then
+If K=3
+Then
+Output(8,6,"WELCOME TO 1998!")
+Else
+Output(8,7,"CRASH AND BURN!")
+End
+Else
+If K=1
+Then
+Output(8,7,"TRY 100CC NEXT!")
+Else
+If K≥3 and F>5000
+Then
+Output(7,7,"IN CLASS, HUH?")
+Output(8,6,"NICE PRIORITIES!")
+Else
+If F>2000
+Then
+Output(8,8,"KART ATTACK!")
+Else
+If F>1000
+Then
+Output(8,9,"ON A ROLL!")
+Else
+Output(8,9,"WHEEL DONE!")
+End
+End
+End
+End
+End
+End
+Pause
+ClrHome:DelVar A:DelVar B:DelVar C:DelVar D:DelVar E:DelVar F:DelVar G:DelVar H:DelVar X:DelVar K

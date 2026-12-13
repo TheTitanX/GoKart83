@@ -1,95 +1,84 @@
-# GoKart v83.2 (TI-83)
+# GoKart CE v2.2 for the TI-84 Plus CE
 
-A tiny scrolling racing game written in TI-BASIC by Mike Brunner (Titan_X).
-Originally developed in 1998, archived on ticalc.org in January 2000, and
-revisited in November 2026. The ambulance is still in service!
+By Mike Brunner (Titan_X) · December 13, 2026
 
-> **Status:** GoKart v83.2 was published on ticalc.org on December 1, 2026, updating the original January 2, 2000 archive entry.
->
-> [Download from ticalc.org](https://www.ticalc.org/archives/files/fileinfo/107/10721.html) · [Download distribution ZIP from GitHub](release/gokart83.zip)
+Keep the little `ᵀ` between the walls for as long as you can. The road scrolls
+automatically. The ambulance is still in service!
 
-![GoKart gameplay](gokart83.gif)
+**[Download GoKart CE v2.2 with the player guide](https://github.com/TheTitanX/GoKart83/raw/refs/heads/ti84ce/release/gokartce.zip)** ·
+[Calculator file only](https://github.com/TheTitanX/GoKart83/raw/refs/heads/ti84ce/ti84ce/build/GOKARTCE.8xp) ·
+[TI-BASIC source](ti84ce/src/GOKARTCE.tibasic)
+
+GoKart CE is a standalone TI-BASIC port of [GoKart v83.2](docs/readme.txt),
+the November 2026 update for the original TI-83. This branch adds a fourth
+class, **CE Turbo**, and keeps the scrolling road, traffic light, crash
+animation, ambulance and score-dependent messages from the TI-83 game.
+
+## Start a race
+
+1. Extract `GOKARTCE.8xp` from the ZIP and transfer it to RAM with WebTILP.
+   The game runs on stock TI-84 Plus CE firmware. No Python, shell or
+   external libraries are required.
+2. Press **PRGM**, choose **GOKARTCE** under **EXEC**, and press **ENTER**
+   to run it. Press **ENTER** at the title screen and pick a class.
+3. Steer with **←** and **→**. Press **2nd** to pause and **ENTER** to resume.
+   Each scroll earns 10 points. A new stage starts every 1,000 points.
+   After a crash, press **ENTER** on the results screen to finish.
+
+Back up any existing `GOKARTCE` before replacing it. The game selects Full
+and Classic modes and clears the variables it uses on normal exit. See
+the [player guide](ti84ce/readme.txt) for the list.
+
+## Choose your class
+
+The 50cc, 100cc and 150cc timings were tuned to match GoKart v83.2 on
+original TI-83 hardware as closely as possible. All three use a centered
+16-column, 8-row playfield. Moving the kart up gives you more time to see
+a curve coming.
+
+| Class | What to expect | Wait per scroll |
+| --- | --- | ---: |
+| 50cc | The most warning before a turn | 180 ms |
+| 100cc | A quicker road and one less row of warning | 120 ms |
+| 150cc | The original 1998 challenge | 80 ms |
+| CE Turbo | The fastest class, with room for turns across all 26 columns | 40 ms |
+
+**CE Turbo** was designed to take full advantage of the TI-84 Plus CE's
+faster CPU. It keeps the same four spaces between the walls as 150cc,
+but the road can swing much farther across the screen. The waits above
+are the programmed delays. Drawing the road and reading the keys also
+take time.
+
+## From Largo High School to the CE
+
+Mike Brunner wrote GoKart in 1998 at Largo High School in Florida. Friends
+traded games over link cables, and Mr. Napierala let Mike show his games
+to the class on the overhead projector calculator.
+
+On January 2, 2000, ticalc.org listed GoKart as [v83.0](archive/v83.0/README.md).
+The README inside the ZIP says v83.1. The [separately recovered v83.1
+program](archive/v83.1/README.md) is preserved alongside that original ZIP.
+The [TI-86 adaptation](archive/ti86/README.md) survives in the archive too.
+
+In November 2026, 28 years after writing the game, Mike revisited the
+TI-83 code. [Version 83.2](CHANGELOG.md) added 50cc and 100cc alongside
+the original 150cc race, unlocked the program and gave the results screen
+a few new wisecracks. On December 1, 2026, it updated the
+[original ticalc.org entry](https://www.ticalc.org/archives/files/fileinfo/107/10721.html).
+GoKart CE v2.2 brings that update to the TI-84 Plus CE.
+
+[Original README](docs/original-readme.txt) · [Recovered development history](docs/development-history.md) · [TI-83 gameplay recording](gokart83.gif)
 
 ## Calculator editions
 
-| Calculator | Playable program | TI-BASIC source | Documentation |
+| Calculator | Program | Source | Documentation |
 | --- | --- | --- | --- |
-| Original TI-83 | [GOKART.83p](GOKART.83p) | [GOKART.tibasic](src/GOKART.tibasic) | [Player guide](docs/readme.txt) |
-| Original TI-82 | [GOKART.82p](ti82/GOKART.82p) | [GOKART.tibasic](ti82/GOKART.tibasic) | [Installation, gameplay, and build guide](ti82/README.md) |
+| TI-84 Plus CE | [GOKARTCE.8xp](ti84ce/build/GOKARTCE.8xp) | [v2.2](ti84ce/src/GOKARTCE.tibasic) | [CE build and verification guide](ti84ce/README.md) |
+| Original TI-83 | [GOKART.83p](GOKART.83p) | [v83.2](src/GOKART.tibasic) | [TI-83 player guide](docs/readme.txt) |
+| Original TI-82 | [GOKART.82p](ti82/GOKART.82p) | [v2.1](ti82/GOKART.tibasic) | [TI-82 guide](ti82/README.md) |
 
-The historical TI-86 fork is preserved in the archive. The Python utilities
-under `tools/` build the calculator files on a computer.
+The `ti84ce` branch maintains the CE edition. The [main branch](https://github.com/TheTitanX/GoKart83/tree/main)
+contains the original TI-83 project and its build instructions.
 
-## Play
-
-Download [`GOKART.83p`](GOKART.83p) and transfer it to an original monochrome
-TI-83 using compatible link software, or import it into Wabbitemu with your own
-TI-83 ROM. Press `PRGM`, select `GOKART` from `EXEC`, and press `ENTER` to run.
-The program is unlocked. Importing it replaces an existing program of the same name.
-
-- Left/right arrows: steer between the road boundaries.
-- `2nd`: pause; `ENTER`: resume.
-- Earn 10 points per loop; advance a stage each 1,000 points.
-
-| Class | Kart row | Additional delay per loop |
-| --- | ---: | ---: |
-| 50cc | 4 | 30 iterations |
-| 100cc | 5 | 15 iterations |
-| 150cc | 6 | None (classic gameplay) |
-
-The game-over screen includes the score, stage, selected class and a score-based
-message. See [player README](docs/readme.txt) and [changelog](CHANGELOG.md).
-
-## Historical archive
-
-- [v83.0 — original ticalc.org distribution and catalog record](archive/v83.0/README.md), including the unmodified 1,328-byte ZIP.
-- [v83.1 — recovered historical program and documentation](archive/v83.1/README.md), preserved separately from the active release.
-
-- [v86.1 — TI-86 historical fork](archive/ti86/README.md): inactive; preserved as-is, with no further releases planned.
-
-## Development
-
-The full recovered development sequence is represented by ten Git commits,
-followed by a documentation/packaging commit. These are reconstructed snapshots,
-not the original historical commit records. The archive listing calls the old
-release v83.0; the recovered binary and its README display v83.1.
-
-- `GOKART.83p`: current calculator binary (original TI-83 format).
-- `src/GOKART.tibasic`: decoded, byte-round-trippable TI-BASIC source.
-- `tools/gokart_codec.py`: Host-side Python 3 TI-BASIC binary codec (development only).
-- `docs/original-readme.txt`: recovered original documentation, unmodified.
-- `docs/development-history.md`: snapshot provenance and checksums.
-- `docs/testing.md`: manual regression checklist.
-- `release/gokart83.zip`: calculator distribution ZIP.
-
-Verify the source/binary correspondence (standard-library Python only):
-
-```sh
-python tools/gokart_codec.py verify GOKART.83p src/GOKART.tibasic
-```
-
-After editing the source, rebuild to a separate file:
-
-```sh
-python tools/gokart_codec.py build GOKART.83p src/GOKART.tibasic build.83p
-```
-
-The codec retains the template's header, variable name and protection flag,
-recalculates lengths and checksum, and only supports GoKart's known token subset.
-Do not strip spaces or replace glyphs indiscriminately: text inside strings is
-significant, and `ᵀ`, `⁻` and `b` encode specific TI tokens. Colons and newlines
-retain the original separators. See the [TI-83 token reference](https://debrouxl.github.io/tilp-linkguide/ti83/tokens.html).
-
-## Compatibility and status
-
-The original and first difficulty build were reported working in Wabbitemu.
-The recovered files have valid checksums and byte-exact source round trips.
-The final snapshot has not been independently executed in this environment.
-TI-83 Plus/TI-84 Plus require format conversion; CE/Evo ports are not included.
-The TI-86 version is an inactive historical fork, archived separately.
-No calculator ROMs are distributed.
-
-Current ticalc.org listing (original archive entry, updated to v83.2): [ticalc.org, file 10721](https://www.ticalc.org/archives/files/fileinfo/107/10721.html).
-
-Copyright (C) 1998-2026 TITAN / Mike Brunner. No new software license has
-been assigned; licensing terms remain for the author to decide.
+Copyright (C) 1998-2026 TITAN / Mike Brunner. Please credit the original
+author when porting or modifying the game.
