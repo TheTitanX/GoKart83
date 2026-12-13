@@ -9,6 +9,12 @@ program on its own. Python is used only on the computer to build and test it.
 
 [Download the game](../release/gokartce.zip) · [Installation and controls](readme.txt) · [History](../README.md#from-largo-high-school-to-the-ce) · [Changes](CHANGELOG.md) · [Test record](TESTING.md)
 
+## Gameplay
+
+| 150cc | CE Turbo |
+| :---: | :---: |
+| ![150cc race on the classic course reaching stage 2 with 1,040 points](media/GoKartCE-150cc.gif) | ![CE Turbo race on the wider course ending with the 28th anniversary message](media/GoKartCE-Turbo.gif) |
+
 ## Display and timing
 
 | Class | CE home-screen row | Row in the classic field | Programmed wait |

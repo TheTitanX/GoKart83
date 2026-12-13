@@ -14,6 +14,12 @@ the November 2026 update for the original TI-83. This branch adds a fourth
 class, **CE Turbo**, and keeps the scrolling road, traffic light, crash
 animation, ambulance and score-dependent messages from the TI-83 game.
 
+## Gameplay
+
+| 150cc | CE Turbo |
+| :---: | :---: |
+| ![150cc race on the classic course reaching stage 2 with 1,040 points](ti84ce/media/GoKartCE-150cc.gif) | ![CE Turbo race on the wider course ending with the 28th anniversary message](ti84ce/media/GoKartCE-Turbo.gif) |
+
 ## Start a race
 
 1. Extract `GOKARTCE.8xp` from the ZIP and transfer it to RAM with WebTILP.
