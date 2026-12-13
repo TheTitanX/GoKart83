@@ -8,7 +8,9 @@ revisited in November 2026. The ambulance is still in service!
 >
 > [Download from ticalc.org](https://www.ticalc.org/archives/files/fileinfo/107/10721.html) · [Download distribution ZIP from GitHub](release/gokart83.zip)
 
-![GoKart gameplay](gokart83.gif)
+| TI-83 · v83.2 | TI-82 · v2.1 |
+| :---: | :---: |
+| ![GoKart gameplay on the TI-83](gokart83.gif) | ![GoKart on the TI-82, a 150cc race ending at 840 points](ti82/gokart82.gif) |
 
 ## Calculator editions
 

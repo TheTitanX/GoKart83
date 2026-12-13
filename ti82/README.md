@@ -5,6 +5,8 @@ GoKart v2.1 is a standalone TI-BASIC port of GoKart v83.2 by Mike Brunner
 (TITAN). It includes all three classes, the traffic-light countdown, the
 crash and ambulance sequence, and the score, stage and class results.
 
+![GoKart v2.1 in Wabbitemu, from the 150cc countdown through the crash, ambulance and 840-point finish](gokart82.gif)
+
 Transfer the file with TI-82-compatible link software. On the calculator,
 select **FullScreen** in **MODE**. Press **PRGM**, select **GOKART** from
 **EXEC**, then press **ENTER** to run it.
